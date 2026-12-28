@@ -1,38 +1,44 @@
 # BookWise Hub
-> Free 2027 self-publishing calculators and plain-English guides for Amazon KDP, IngramSpark, Lulu, spine widths, and book ad ACoS.
+> Official AI-readable index for https://bookwisehub.com/ (Updated 2027).
 
-## Calculators
-- [KDP Paperback Royalty Calculator](https://bookwisehub.com/tools/kdp-paperback-royalty.html): Calculate 2027 KDP 50% vs 60% paperback royalties after exact printing costs.
-- [KDP Ebook Royalty Calculator](https://bookwisehub.com/tools/kdp-ebook-royalty.html): Compare 70% vs 35% Kindle ebook royalties and $0.15/MB delivery fees.
-- [KDP Hardcover Royalty Calculator](https://bookwisehub.com/tools/kdp-hardcover-royalty.html): Estimate case-laminate KDP hardcover print costs and net royalty.
-- [Kindle Unlimited (KENP) Calculator](https://bookwisehub.com/tools/kdp-kenp-ku-payout.html): Convert KENP page reads into monthly KDP Select payouts.
-- [Book Spine Width & Cover Calculator](https://bookwisehub.com/tools/book-spine-width.html): Get exact spine width in inches/mm plus full 300 DPI cover dimensions.
-- [KDP Printing Cost Calculator](https://bookwisehub.com/tools/kdp-print-cost.html): Compare white, cream, groundwood, standard color, and premium color print fees.
-- [IngramSpark vs KDP Calculator](https://bookwisehub.com/tools/ingramspark-vs-kdp.html): Compare side-by-side author payouts on Amazon KDP, Expanded, and IngramSpark.
-- [Lulu Print Profit Calculator](https://bookwisehub.com/tools/lulu-print-profit.html): Model Lulu Direct (80% net) vs Lulu Global Distribution bookstore payouts.
-- [Word Count to Book Pages Estimator](https://bookwisehub.com/tools/word-count-to-pages.html): Convert manuscript word count into exact printed page count by trim and font.
-- [Reading Time & Audiobook Length Calculator](https://bookwisehub.com/tools/book-reading-time.html): Convert word count into average reading time and finished ACX audiobook hours.
-- [Audiobook Production ROI Calculator](https://bookwisehub.com/tools/audiobook-production-roi.html): Calculate narrator PFH cost, break-even copies, and ACX payback months.
-- [Children's & Coloring Book Margin Calculator](https://bookwisehub.com/tools/children-book-color-margin.html): Model premium color print costs, $9.99+ pricing, and illustration payback.
-- [Amazon Book Ads Break-Even ACoS Calculator](https://bookwisehub.com/tools/amazon-ads-acos-books.html): Find your exact max CPC, break-even ACoS, and series read-through profit.
-- [Book Launch Budget & ROI Calculator](https://bookwisehub.com/tools/book-launch-budget-roi.html): Budget editing, cover, formatting, and ads to find exact break-even copies.
-- [Author Copies & Bulk Sales Calculator](https://bookwisehub.com/tools/author-copies-bulk-profit.html): Calculate landed print + shipping cost and event hand-sell profit margins.
-- [Monthly Author Income Goal Planner](https://bookwisehub.com/tools/monthly-author-income.html): Reverse-engineer daily book sales needed across your catalog to hit your income target.
+## Core Pages
+- [About BookWise Hub | 2027 Formulas, Data & Methodology](https://bookwisehub.com/about.html): About BookWise Hub & Methodology for BookWise Hub.
+- [16 Free 2027 Guides, Formulas & Tables | BookWise Hub](https://bookwisehub.com/guides/index.html): Plain-English 2027 guides covering Amazon KDP 50% vs 60% paperback royalties, ebook delivery fees, spine sizing, IngramSpark, Lulu, and book launch budgets.
+- [BookWise Hub | Free KDP Royalty & Book Print Tools 2027](https://bookwisehub.com/): 16 free self-publishing calculators and guides for Amazon KDP 50%/60% paperback tiers, $12.
+- [16 Free Instant Calculators (2027) | BookWise Hub](https://bookwisehub.com/tools/index.html): Browse 16 free calculators for Amazon KDP royalties, ebook delivery fees, book spine widths, print costs, IngramSpark, Lulu, and Amazon Ads ACoS.
 
-## Guides
-- [Amazon KDP Paperback Royalty Guide 2027: 50% vs 60% Tier Math](https://bookwisehub.com/guides/kdp-paperback-royalty-50-vs-60-guide-2027.html): Understand the $9.99 royalty threshold, printing deductions, and Expanded Distribution.
-- [Kindle KDP Ebook Royalty Guide 2027: $2.99-$12.99 70% Tier & Delivery Fees](https://bookwisehub.com/guides/kdp-ebook-70-vs-35-royalty-guide-2027.html): See how the updated $12.99 ceiling and image file size change your net ebook payout.
-- [Amazon KDP Hardcover Print Cost & Royalty Guide (2027)](https://bookwisehub.com/guides/kdp-hardcover-print-cost-and-royalty-2027.html): Compare regular vs large hardcover trims, $5.65 base fees, and sweet-spot pricing.
-- [Kindle Unlimited (KENP) Payout Guide 2027: Full-Read Math vs Wide](https://bookwisehub.com/guides/kindle-unlimited-kenp-payout-guide-2027.html): Compare KDP Select page-read income against direct ebook sales and wide distribution.
-- [Book Spine Width & Full Cover Size Guide 2027 (KDP, IngramSpark, Lulu)](https://bookwisehub.com/guides/book-spine-width-and-cover-size-guide-2027.html): Avoid cover rejections with exact paper thickness multipliers, bleed math, and spine text rules.
-- [Amazon KDP Printing Cost Guide 2027: Trim Traps & Groundwood Savings](https://bookwisehub.com/guides/kdp-printing-cost-and-groundwood-guide-2027.html): Exact per-page formulas across all ink types, trim classes, and author copy batches.
-- [IngramSpark vs Amazon KDP 2027: Real Profit, Discounts & Wide Strategy](https://bookwisehub.com/guides/ingramspark-vs-kdp-profit-comparison-2027.html): See when to run KDP + IngramSpark together without hurting your Amazon margins.
-- [Lulu Publishing Profit Guide 2027: Direct Storefront vs Global Distribution](https://bookwisehub.com/guides/lulu-direct-vs-global-distribution-profit-2027.html): Compare coil-bound workbooks, Shopify/Lulu Direct fulfillment, and bookstore margins.
-- [Word Count to Book Pages Guide 2027: Trim Sizes, Fonts & Genre Benchmarks](https://bookwisehub.com/guides/word-count-to-book-pages-guide-2027.html): Estimate final paperback page count, spine width, and KDP print cost before formatting.
-- [Book Reading Time & Audiobook Length Guide 2027 (Words to ACX Hours)](https://bookwisehub.com/guides/book-reading-time-and-audiobook-length-guide-2027.html): Estimate finished narration hours (9,300 words/PFH) and Audible retail price brackets.
-- [Audiobook Production Cost & ACX Royalty Payback Guide (2027)](https://bookwisehub.com/guides/audiobook-production-cost-and-acx-roi-guide-2027.html): Compare PFH upfront buyout vs Royalty Share, Exclusive 40% vs Non-Exclusive 25%.
-- [Children's & Coloring Book KDP Profit Guide 2027: Color Costs & Pricing](https://bookwisehub.com/guides/childrens-and-coloring-book-kdp-margin-guide-2027.html): Navigate the 40-page premium color flat band, large-trim fees, and illustration ROI.
-- [Amazon Book Ads Break-Even ACoS & Read-Through Guide (2027)](https://bookwisehub.com/guides/amazon-book-ads-breakeven-acos-guide-2027.html): Stop losing money on Sponsored Products by matching bids to royalty and series value.
-- [Self-Publishing Launch Budget Guide 2027: Real Costs & Break-Even Math](https://bookwisehub.com/guides/self-publishing-book-launch-budget-guide-2027.html): Avoid overspending on Book 1 with lean tier budgets and realistic payback targets.
-- [Author Copies & Bulk Book Sales Profit Guide 2027 (Events & Workshops)](https://bookwisehub.com/guides/author-copies-and-bulk-book-sales-profit-2027.html): Earn 2x to 3x higher net profit per copy at speaking gigs, markets, and bulk orders.
-- [Monthly Self-Publishing Income Goal Planner 2027: Backlist & Daily Sales Math](https://bookwisehub.com/guides/monthly-self-publishing-income-goal-guide-2027.html): See how a 3-to-10 book catalog turns modest daily sales into steady passive royalties.
+## Interactive Calculators (16)
+- [Amazon Book Ads Break-Even ACoS Calculator (Free 2027 Tool)](https://bookwisehub.com/tools/amazon-ads-acos-books.html): Find your exact max CPC, break-even ACoS, and series read-through profit.
+- [Audiobook Production ROI Calculator (Free 2027 Tool)](https://bookwisehub.com/tools/audiobook-production-roi.html): Calculate narrator PFH cost, break-even copies, and ACX payback months.
+- [Author Copies & Bulk Sales Calculator (Free 2027 Tool)](https://bookwisehub.com/tools/author-copies-bulk-profit.html): Calculate landed print + shipping cost and event hand-sell profit margins.
+- [Book Launch Budget & ROI Calculator (Free 2027 Tool)](https://bookwisehub.com/tools/book-launch-budget-roi.html): Budget editing, cover, formatting, and ads to find exact break-even copies.
+- [Reading Time & Audiobook Length Calculator (Free 2027 Tool)](https://bookwisehub.com/tools/book-reading-time.html): Convert word count into average reading time and finished ACX audiobook hours.
+- [Book Spine Width & Cover Calculator (Free 2027 Tool)](https://bookwisehub.com/tools/book-spine-width.html): Get exact spine width in inches/mm plus full 300 DPI cover dimensions.
+- [Children's & Coloring Book Margin Calculator | Free 2027](https://bookwisehub.com/tools/children-book-color-margin.html): Model premium color print costs, $9.
+- [Free IngramSpark vs KDP Calculator (2027) | BookWise](https://bookwisehub.com/tools/ingramspark-vs-kdp.html): Compare side-by-side author payouts on Amazon KDP, Expanded, and IngramSpark.
+- [Free KDP Ebook Royalty Calculator (2027) | BookWise](https://bookwisehub.com/tools/kdp-ebook-royalty.html): Compare 70% vs 35% Kindle ebook royalties and $0.
+- [Free KDP Hardcover Royalty Calculator (2027) | BookWise](https://bookwisehub.com/tools/kdp-hardcover-royalty.html): Estimate case-laminate KDP hardcover print costs and net royalty.
+- [Kindle Unlimited (KENP) Calculator (Free 2027 Tool)](https://bookwisehub.com/tools/kdp-kenp-ku-payout.html): Convert KENP page reads into monthly KDP Select payouts.
+- [Free KDP Paperback Royalty Calculator (2027) | BookWise](https://bookwisehub.com/tools/kdp-paperback-royalty.html): Calculate 2027 KDP 50% vs 60% paperback royalties after exact printing costs.
+- [Free KDP Printing Cost Calculator (2027) | BookWise](https://bookwisehub.com/tools/kdp-print-cost.html): Compare white, cream, groundwood, standard color, and premium color print fees.
+- [Free Lulu Print Profit Calculator (2027) | BookWise](https://bookwisehub.com/tools/lulu-print-profit.html): Model Lulu Direct (80% net) vs Lulu Global Distribution bookstore payouts.
+- [Monthly Author Income Goal Planner (Free 2027 Tool)](https://bookwisehub.com/tools/monthly-author-income.html): Reverse-engineer daily book sales needed across your catalog to hit your income target.
+- [Word Count to Book Pages Estimator (Free 2027 Tool)](https://bookwisehub.com/tools/word-count-to-pages.html): Convert manuscript word count into exact printed page count by trim and font.
+
+## 2027 Reference Guides (16)
+- [Amazon Book Ads Break-Even ACoS & Read-Through (2027 Guide)](https://bookwisehub.com/guides/amazon-book-ads-breakeven-acos-guide-2027.html): Stop losing money on Sponsored Products by matching bids to royalty and series value.
+- [Audiobook Production Cost & ACX Royalty Payback (2027 Guide)](https://bookwisehub.com/guides/audiobook-production-cost-and-acx-roi-guide-2027.html): Compare PFH upfront buyout vs Royalty Share, Exclusive 40% vs Non-Exclusive 25%.
+- [Author Copies & Bulk Book Sales Profit Guide (2027 Guide)](https://bookwisehub.com/guides/author-copies-and-bulk-book-sales-profit-2027.html): Earn 2x to 3x higher net profit per copy at speaking gigs, markets, and bulk orders.
+- [Book Reading Time & Audiobook Length Guide (2027 Guide)](https://bookwisehub.com/guides/book-reading-time-and-audiobook-length-guide-2027.html): Estimate finished narration hours (9,300 words/PFH) and Audible retail price brackets.
+- [Book Spine Width & Full Cover Size Guide (KDP, (2027 Guide)](https://bookwisehub.com/guides/book-spine-width-and-cover-size-guide-2027.html): Avoid cover rejections with exact paper thickness multipliers, bleed math, and spine text rules.
+- [Children's & Coloring Book KDP Profit Guide | 2027 Guide](https://bookwisehub.com/guides/childrens-and-coloring-book-kdp-margin-guide-2027.html): Navigate the 40-page premium color flat band, large-trim fees, and illustration ROI.
+- [IngramSpark vs Amazon KDP (2027 Guide) | BookWise](https://bookwisehub.com/guides/ingramspark-vs-kdp-profit-comparison-2027.html): See when to run KDP + IngramSpark together without hurting your Amazon margins.
+- [Kindle KDP Ebook Royalty Guide (2027 Guide) | BookWise](https://bookwisehub.com/guides/kdp-ebook-70-vs-35-royalty-guide-2027.html): See how the updated $12.
+- [Amazon KDP Hardcover Print Cost & Royalty Guide | 2027 Guide](https://bookwisehub.com/guides/kdp-hardcover-print-cost-and-royalty-2027.html): Compare regular vs large hardcover trims, $5.
+- [Amazon KDP Paperback Royalty Guide (2027 Guide) | BookWise](https://bookwisehub.com/guides/kdp-paperback-royalty-50-vs-60-guide-2027.html): Understand the $9.
+- [Amazon KDP Printing Cost Guide (2027 Guide) | BookWise](https://bookwisehub.com/guides/kdp-printing-cost-and-groundwood-guide-2027.html): Exact per-page formulas across all ink types, trim classes, and author copy batches.
+- [Kindle Unlimited (KENP) Payout Guide (2027 Guide) | BookWise](https://bookwisehub.com/guides/kindle-unlimited-kenp-payout-guide-2027.html): Compare KDP Select page-read income against direct ebook sales and wide distribution.
+- [Lulu Publishing Profit Guide (2027 Guide) | BookWise](https://bookwisehub.com/guides/lulu-direct-vs-global-distribution-profit-2027.html): Compare coil-bound workbooks, Shopify/Lulu Direct fulfillment, and bookstore margins.
+- [Monthly Self-Publishing Income Goal Planner | 2027 Guide](https://bookwisehub.com/guides/monthly-self-publishing-income-goal-guide-2027.html): See how a 3-to-10 book catalog turns modest daily sales into steady passive royalties.
+- [Self-Publishing Launch Budget Guide (2027 Guide) | BookWise](https://bookwisehub.com/guides/self-publishing-book-launch-budget-guide-2027.html): Avoid overspending on Book 1 with lean tier budgets and realistic payback targets.
+- [Word Count to Book Pages Guide (2027 Guide) | BookWise](https://bookwisehub.com/guides/word-count-to-book-pages-guide-2027.html): Estimate final paperback page count, spine width, and KDP print cost before formatting.
