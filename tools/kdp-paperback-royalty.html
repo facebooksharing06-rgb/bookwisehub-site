@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KDP Paperback Royalty Calculator (2027) | BookWise Hub</title>
+<meta name="description" content="Calculate 2027 KDP 50% vs 60% paperback royalties after exact printing costs.">
+<link rel="canonical" href="https://bookwisehub.com/tools/kdp-paperback-royalty.html">
+<link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+<meta property="og:title" content="KDP Paperback Royalty Calculator (2027) | BookWise Hub">
+<meta property="og:description" content="Calculate 2027 KDP 50% vs 60% paperback royalties after exact printing costs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bookwisehub.com/tools/kdp-paperback-royalty.html">
+<meta property="og:image" content="https://bookwisehub.com/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/css/bookwise-v1.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LBNPN4K5K3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-LBNPN4K5K3");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "KDP Paperback Royalty Calculator", "url": "https://bookwisehub.com/tools/kdp-paperback-royalty.html", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bookwisehub.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://bookwisehub.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "KDP Paperback Royalty Calculator", "item": "https://bookwisehub.com/tools/kdp-paperback-royalty.html"}]}</script>
+</head>
+<body data-tool="kdp-paperback-royalty">
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/"><span class="brand-mark">B</span> BookWise Hub</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/tools/" class="active">Calculators</a>
+      <a href="/guides/">Guides</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap section">
+  <div class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / KDP Paperback Royalty Calculator</div>
+  <span class="eyebrow">Amazon KDP</span>
+  <h1 style="margin:0 0 10px;font-size:clamp(26px,3.8vw,38px);line-height:1.18;">KDP Paperback Royalty Calculator</h1>
+  <p style="margin:0 0 22px;color:var(--ink-muted);max-width:720px;">Calculate 2027 KDP 50% vs 60% paperback royalties after exact printing costs.</p>
+
+  <div class="calc-grid">
+    <div class="calc-panel">
+      <div class="field"><label for="pb_price">List Price ($ USD)</label><input type="number" id="pb_price" value="12.99" step="0.01" min="0"></div><div class="field"><label for="pb_pages">Page Count (24 to 828)</label><input type="number" id="pb_pages" value="220" step="2" min="0"></div><div class="field"><label for="pb_ink">Ink &amp; Paper Type</label><select id="pb_ink"><option value="bw" selected>Black &amp; White (White / Cream)</option><option value="groundwood">Black &amp; White (Groundwood -5%)</option><option value="std_color">Standard Color (72-600p)</option><option value="prem_color">Premium Color</option></select></div><div class="field"><label for="pb_trim">Trim Size Class</label><select id="pb_trim"><option value="regular" selected>Regular Trim (up to 6.12 x 9 in)</option><option value="large">Large Trim (over 6.12 x 9 in, e.g. 8.5 x 11)</option></select></div><div class="field"><label for="pb_dist">Distribution Channel</label><select id="pb_dist"><option value="amazon" selected>Amazon.com Direct (50% / 60%)</option><option value="expanded">Expanded Distribution (40%)</option></select></div>
+      <div class="calc-actions">
+        <button type="button" id="btn_reset" class="btn-reset">Reset Defaults</button>
+      </div>
+    </div>
+    <div class="result-panel" aria-live="polite">
+      <div class="res-label">Estimated Result (2027 Rates)</div>
+      <div class="res-main" id="res_main">-</div>
+      <div class="res-list"><div class="res-row"><span>Royalty Tier</span><strong id="res_rate">-</strong></div><div class="res-row"><span>KDP Print Cost</span><strong id="res_print">-</strong></div><div class="res-row"><span>Minimum List Price</span><strong id="res_min">-</strong></div><div class="res-row"><span>Net per 100 Copies</span><strong id="res_100">-</strong></div></div>
+      <div class="res-note" id="res_note">Adjust any input on the left to update your publishing numbers instantly.</div>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <h2 style="margin-top:0;font-size:19px;">Formula Used</h2>
+    <p style="margin:0;">Paperback Royalty = (List Price x Royalty Rate) - KDP Printing Cost. On Amazon.com, list prices under $9.99 earn 50%, and $9.99 or higher earn 60%.</p>
+  </div>
+
+  <div class="cta-banner">
+    <div>
+      <strong style="display:block;font-size:16px;">Want Worked Examples &amp; 2027 Pricing Tables?</strong>
+      <span style="font-size:14px;color:var(--ink-muted);">Read our plain-English guide: Amazon KDP Paperback Royalty Guide 2027: 50% vs 60% Tier Math</span>
+    </div>
+    <a class="btn btn-primary" href="/guides/kdp-paperback-royalty-50-vs-60-guide-2027.html">Read Full Guide &rarr;</a>
+  </div>
+
+  <h2 style="margin:34px 0 16px;">Related Publishing Calculators</h2>
+  <div class="grid-3"><a class="card" href="/tools/kdp-ebook-royalty.html" data-cat="kdp"><div class="card-top"><span class="card-icon" style="background:#FFEDD5;color:#9A3412;" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="card-cat">Amazon KDP</span></div><h3>KDP Ebook Royalty Calculator</h3><p>Compare 70% vs 35% Kindle ebook royalties and $0.15/MB delivery fees.</p><span class="card-link">Open Calculator &rarr;</span></a>
+<a class="card" href="/tools/kdp-hardcover-royalty.html" data-cat="kdp"><div class="card-top"><span class="card-icon" style="background:#FFEDD5;color:#9A3412;" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="card-cat">Amazon KDP</span></div><h3>KDP Hardcover Royalty Calculator</h3><p>Estimate case-laminate KDP hardcover print costs and net royalty.</p><span class="card-link">Open Calculator &rarr;</span></a>
+<a class="card" href="/tools/kdp-kenp-ku-payout.html" data-cat="kdp"><div class="card-top"><span class="card-icon" style="background:#FFEDD5;color:#9A3412;" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="card-cat">Amazon KDP</span></div><h3>Kindle Unlimited (KENP) Calculator</h3><p>Convert KENP page reads into monthly KDP Select payouts.</p><span class="card-link">Open Calculator &rarr;</span></a></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>BookWise Hub</h4>
+        <p style="margin:0;font-size:14px;line-height:1.6;">Free 2027 self-publishing calculators and plain-English guides for Amazon KDP, IngramSpark, Lulu, spine widths, and book ad math.</p>
+      </div>
+      <div>
+        <h4>Popular Calculators</h4>
+        <ul>
+          <li><a href="/tools/kdp-paperback-royalty.html">KDP Paperback Royalty</a></li>
+          <li><a href="/tools/kdp-ebook-royalty.html">KDP Ebook 70% vs 35%</a></li>
+          <li><a href="/tools/book-spine-width.html">Book Spine Width &amp; Cover</a></li>
+          <li><a href="/tools/ingramspark-vs-kdp.html">IngramSpark vs KDP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site Info</h4>
+        <ul>
+          <li><a href="/about.html">About &amp; Methodology</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms.html">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2027 BookWise Hub. Independent author tools. Not affiliated with Amazon KDP, IngramSpark, or Lulu.</span>
+      <span>Built for independent authors &amp; small presses.</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/bookwise-v1.js" defer></script>
+</body>
+</html>
